@@ -1,0 +1,35 @@
+name: duelo_sistemas
+description: "Duelo de Sistemas - quiz de Ingeniería de Sistemas con duelos en tiempo real."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Navegación (etapa 2)
+  go_router: ^14.6.2
+
+  # Estado global (etapa 3)
+  flutter_riverpod: ^2.6.1
+
+  # Base de datos local (etapa 3)
+  drift: ^2.22.0
+  drift_flutter: ^0.2.4
+
+  # Conexión con el backend (etapa 4)
+  http: ^1.2.2
+  web_socket_channel: ^3.0.1
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+  drift_dev: ^2.22.0
+  build_runner: ^2.4.13
+
+flutter:
+  uses-material-design: true
